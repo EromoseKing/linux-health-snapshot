@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+raw-output.txt
+raw-errors.txt
+notmatter.sh
+validation.txt
+

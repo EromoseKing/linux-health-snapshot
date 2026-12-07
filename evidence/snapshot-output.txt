@@ -1,0 +1,43 @@
+Captured UTC: 2026-12-03T00:53:25.525316+00:00
+
+
+==================================================
+1. SYSTEM OVERVIEW
+
+Hostname:
+[REDACTED_HOSTNAME]
+
+OS distribution (PRETTY_NAME):
+Ubuntu 24.04.3 LTS
+
+Kernel version:
+[REDACTED_KERNEL_RELEASE]
+
+Uptime:
+up 5 days, 9 hours, 52 minutes
+
+==================================================
+2. HARDWARE RESOURCE USAGE
+
+Load averages (1, 5, 15 minutes):
+0.26 0.32 0.24
+
+Online processing units:
+8
+
+Memory and swap usage:
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       9.0Gi       1.1Gi       1.2Gi       5.7Gi       5.9Gi
+Swap:          4.0Gi       2.3Gi       1.7Gi
+
+Filesystem containing /:
+Filesystem      Size  Used Avail Use% Mounted on
+[REDACTED_DEVICE]  233G  102G  120G  47% /
+
+==================================================
+3. FAILED SYSTEM SERVICES
+
+Failed service units:
+vmware.service loaded failed failed LSB: This service starts and stops VMware services
+
+Collection status: 1 (0=complete, 1=incomplete).
