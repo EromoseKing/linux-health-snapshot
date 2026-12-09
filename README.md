@@ -57,9 +57,6 @@ shellcheck --shell=bash --severity=style health_snapshot.sh
 python3 -m unittest discover -s tests -v
 ```
 
-See `evidence/validation.txt` for executed checks and the ShellCheck review.
-Repeat linting after changing the script. Review the staged diff and ensure no
-raw captures are included before committing from your existing repository.
 
 ## Security choices and limits
 
